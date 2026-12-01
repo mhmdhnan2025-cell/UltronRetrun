@@ -1,0 +1,197 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  }
+  
+  code, pre, .font-mono {
+    font-family: 'JetBrains Mono', monospace;
+  }
+
+  .font-serif {
+    font-family: 'Newsreader', Georgia, Cambria, 'Times New Roman', Times, serif;
+  }
+}
+
+/* Custom subtle scrollbar */
+::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.4);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* Atmospheric Glass Cards and Panels */
+.media-card {
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(24px) saturate(160%);
+  -webkit-backdrop-filter: blur(24px) saturate(160%);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  box-shadow: 0 30px 60px -12px rgba(0, 0, 0, 0.7), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+}
+
+.media-card-active {
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(28px) saturate(180%);
+  -webkit-backdrop-filter: blur(28px) saturate(180%);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  box-shadow: 0 30px 60px -12px rgba(0, 0, 0, 0.8), inset 0 1px 0 rgba(255, 255, 255, 0.15);
+}
+
+.glass-panel {
+  background: rgba(10, 10, 12, 0.75);
+  backdrop-filter: blur(32px) saturate(180%);
+  -webkit-backdrop-filter: blur(32px) saturate(180%);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 25px 70px rgba(0, 0, 0, 0.8), inset 0 1px 0 rgba(255, 255, 255, 0.1);
+}
+
+.glass-pill {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.glass-pill:hover {
+  background: rgba(255, 255, 255, 0.09);
+  border-color: rgba(255, 255, 255, 0.18);
+}
+
+.magma-glow {
+  filter: drop-shadow(0 0 30px rgba(255, 78, 0, 0.35));
+}
+
+.purple-glow {
+  filter: drop-shadow(0 0 30px rgba(142, 45, 226, 0.35));
+}
+
+/* Subtle Animated Waveform Bar */
+@keyframes waveformBarPulse {
+  0%, 100% {
+    transform: scaleY(0.28);
+    opacity: 0.55;
+  }
+  50% {
+    transform: scaleY(1);
+    opacity: 1;
+  }
+}
+
+.animate-waveform-bar {
+  animation: waveformBarPulse 0.85s ease-in-out infinite alternate;
+  transform-origin: bottom;
+}
+
+/* ============================================================ */
+/* FULL PREMIUM OBSIDIAN BLACK DARK THEME */
+/* ============================================================ */
+body.theme-dark-aura {
+  background-color: #000000 !important;
+  color: #f4f4f5 !important;
+}
+
+.theme-dark-aura main {
+  background-color: #000000 !important;
+}
+
+.theme-dark-aura .bg-\[\#050505\] {
+  background-color: #000000 !important;
+}
+
+.theme-dark-aura .bg-\[\#0a0a0c\],
+.theme-dark-aura .bg-\[\#0d0e12\],
+.theme-dark-aura .bg-slate-950,
+.theme-dark-aura .bg-black\/40,
+.theme-dark-aura .bg-black\/60,
+.theme-dark-aura .bg-black\/80 {
+  background-color: #040405 !important;
+}
+
+.theme-dark-aura .border-white\/10,
+.theme-dark-aura .border-white\/15,
+.theme-dark-aura .border-zinc-800,
+.theme-dark-aura .border-slate-800 {
+  border-color: rgba(255, 255, 255, 0.09) !important;
+}
+
+.theme-dark-aura .glass-panel {
+  background: rgba(4, 4, 6, 0.97) !important;
+  border-color: rgba(255, 255, 255, 0.12) !important;
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 1), inset 0 1px 0 rgba(255, 255, 255, 0.1) !important;
+}
+
+.theme-dark-aura .glass-pill {
+  background: rgba(8, 8, 10, 0.94) !important;
+  border-color: rgba(255, 255, 255, 0.14) !important;
+}
+
+.theme-dark-aura .media-card {
+  background: rgba(6, 6, 8, 0.92) !important;
+  border-color: rgba(255, 255, 255, 0.1) !important;
+  box-shadow: 0 30px 60px -12px rgba(0, 0, 0, 0.98), inset 0 1px 0 rgba(255, 255, 255, 0.08) !important;
+}
+
+/* Premium Black Dock & Buttons styling in Full Dark Theme */
+.theme-dark-aura footer .bg-black\/60 {
+  background-color: rgba(2, 2, 3, 0.98) !important;
+  border-color: rgba(255, 255, 255, 0.16) !important;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 1), inset 0 1px 0 rgba(255, 255, 255, 0.14) !important;
+}
+
+.theme-dark-aura footer .bg-white\/\[0\.04\] {
+  background-color: rgba(6, 6, 8, 0.95) !important;
+  border-color: rgba(255, 255, 255, 0.14) !important;
+}
+
+.theme-dark-aura #btn-master-session {
+  background: linear-gradient(180deg, #18181b 0%, #09090b 100%) !important;
+  border-color: rgba(255, 255, 255, 0.25) !important;
+  color: #ffffff !important;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.9), inset 0 1px 0 rgba(255, 255, 255, 0.3) !important;
+}
+
+.theme-dark-aura #btn-master-session:hover {
+  background: linear-gradient(180deg, #27272a 0%, #121215 100%) !important;
+  border-color: rgba(255, 255, 255, 0.35) !important;
+}
+
+.theme-dark-aura header {
+  background: rgba(2, 2, 3, 0.95) !important;
+  border-bottom-color: rgba(255, 255, 255, 0.1) !important;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.8) !important;
+}
+
+.theme-dark-aura .bg-black\/40 {
+  background-color: rgba(4, 4, 6, 0.96) !important;
+  border-color: rgba(255, 255, 255, 0.1) !important;
+}
+
+.theme-dark-aura button.bg-white\/\[0\.04\],
+.theme-dark-aura button.bg-white\/\[0\.06\] {
+  background-color: rgba(12, 12, 16, 0.9) !important;
+  border-color: rgba(255, 255, 255, 0.12) !important;
+}
+
+.theme-dark-aura button.bg-white\/\[0\.04\]:hover,
+.theme-dark-aura button.bg-white\/\[0\.06\]:hover {
+  background-color: rgba(20, 20, 26, 0.95) !important;
+  border-color: rgba(255, 255, 255, 0.2) !important;
+}
+
+.cosmic-galaxy-glow {
+  filter: drop-shadow(0 0 30px rgba(255, 255, 255, 0.35));
+}
+

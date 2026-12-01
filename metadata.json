@@ -1,0 +1,17 @@
+{
+  "name": "ULTRON - Real-Time AI Desktop Companion",
+  "description": "Futuristic real-time AI companion with AI Email & Calendar Automation Suite (zero-open unread intelligence, personal & university multi-account, PC attachment search, scheduled email & overdue task recovery), real Google Chrome browser control agent, native Windows computer control, image generation, chat transcript archival, Pakistani Urdu & English fluency, and fluid audio-reactive visualizer.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera",
+    "display-capture"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
+
+
+
+
+
